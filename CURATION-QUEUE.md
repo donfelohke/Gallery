@@ -61,3 +61,10 @@ Before copying a source into `assets/`:
 Start with **A1 Arrival, A2 Craft, A3 Identity and A4 Care**. This covers awareness, proof, emotional positioning and retention without overfilling the collection. Add A5–A7 only after the individual source files and rights are verified.
 
 **Important:** This queue is a curation decision record. It does not claim that any poster image has been uploaded, approved, or released.
+
+## Historical archive — NAKEBUSEN / BLACK PEARL
+
+**Record:** [NAK-BLACK-PEARL-001](NAK-BLACK-PEARL-001.md)  
+**Disposition:** Historical reference only; not a current campaign and not approved for public promotion.
+
+Three user-supplied photographs document one physical poster carrying the wording **NAKEBUSEN / BLACK PEARL / BRAIDING | DREADLOCKS | NAILS**, with FELOH contact text and @donfelohke. The original designer, date, embedded-image rights and depicted-person consent remain unknown. Do not treat the poster or its imagery as current service advertising. The current public speciality is loc care; braiding and nail care are private on-demand enquiries, while facials and general hair care require readiness confirmation. The three binary image files have not yet been deposited in this repository.
