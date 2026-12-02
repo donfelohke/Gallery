@@ -25,3 +25,7 @@ Gallery is a supporting asset-governance repository, not a public image CDN or a
 An asset is not approved merely because it exists, is generated, is uploaded or appears in a merged pull request. Record creator/source, rights or permission, intended use, restrictions, consent where relevant, integrity and explicit human approval.
 
 The public NAKEBUSEN website remains text-first and does not embed Gallery assets. **ONLY NAKEBUSEN TRANSACTS.**
+
+## Portfolio-wide quality standard
+
+- [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
