@@ -48,8 +48,8 @@ Approval is asset-specific and use-specific. A generated portrait is not documen
 
 - [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared identity, governance, evidence and provenance.
 - [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — GRACE / ROOT and sole transaction interface.
-- [WARENA](https://github.com/donfelohke/WARENA) — GRIT / CAPABILITY engineering.
-- [IKAI](https://github.com/donfelohke/Ikai) — MIRROR research.
+- [WARENA](https://github.com/donfelohke/WARENA) — GRIT / CAPABILITY engineering, including the developing WARENA MOVEMENT technical programme.
+- [IKAI](https://github.com/donfelohke/Ikai) — IKAI = NAKEBUSEN + WARENA integration R&D / MIRROR; work in progress, not a released product or transaction domain.
 - [GENJE](https://github.com/donfelohke/Genje) — GLORY / EXPRESSION and creative practice.
 - [Public website](https://donfelohke.github.io/) — currently text-first; Gallery assets are not automatically embedded or published there.
 
