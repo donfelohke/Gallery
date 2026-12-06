@@ -33,3 +33,6 @@ The public NAKEBUSEN website remains text-first and does not embed Gallery asset
 ## Quality and assurance
 
 - [Project-specific quality and assurance review](QUALITY-AND-ASSURANCE-2026-12-03.md) — validation, publication, maintenance and evidence requirements for this repository.
+
+## Portfolio technology programme · 6 December 2026
+- [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — shared pursuit and technology map; Gallery's asset-rights, consent and human-approval gates remain controlling.
