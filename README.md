@@ -4,7 +4,7 @@
 
 Gallery maintains the provenance, rights, consent, attribution, integrity and approval records for visual and other creative assets associated with the FELOH practice.
 
-**Gallery is a supporting repository—not a fifth practice domain, public image CDN or automatically published portfolio.** Uploading, generating, committing or merging an asset does not approve it for public use.
+**Gallery is a supporting repository—not a fifth practice domain, public image CDN or automatically published portfolio.** Uploading, generating, committing or merging an asset does not approve it for public use. The public NAKEBUSEN website must not embed Gallery images without separate, explicit asset approval.
 
 ## Start here
 
