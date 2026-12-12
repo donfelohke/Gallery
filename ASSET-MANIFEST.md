@@ -1,7 +1,7 @@
 # Asset Manifest
 
 **Status:** Intake in progress. No asset is approved for public release by this manifest alone.  
-**Last reviewed:** 2026-11-20 · copy-reference correction only; asset approvals unchanged  
+**Last reviewed:** 2026-12-06 · canonical service-price references corrected; asset approval states unchanged  
 **Curation queue:** [CURATION-QUEUE.md](CURATION-QUEUE.md)
 
 ## Admission rules
@@ -43,19 +43,19 @@ Before marking an item approved:
 
 ## Canonical service details for copy checks
 
-- Retouch & Styling: **KES 700+**
-- Sisterlocs Retie: **KES 1,500+**
-- Artificial Locs Installation: **KES 3,500**
-- Current scope excludes braiding.
+The current NAKEBUSEN owner-approved public prices are fixed for the listed service scopes:
 
-These values are copy-check references, not evidence that a poster has been verified or approved. Artificial Locs Installation is KES 3,500 without a plus sign. Reconfirm before releasing any pricing artwork.
+- Retouch & Styling: **KES 700**
+- Sisterlocs Retie: **KES 1,500**
+- Artificial Locs Installation: **KES 3,500**
+
+Do not append a plus sign or describe these listed prices as starting prices. Any work outside a listed service scope must be explained and separately agreed before proceeding. These values are copy-check references only; they do not establish that a poster has been verified or approved. Confirm any proposed pricing artwork against the [NAKEBUSEN service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md) and [fixed pricing decision](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/PRICE-DECISION-2026-12-02.md) before approval.
 
 ## Current implementation status
 
 The curation queue and intake documentation identify candidates only. The individual image binaries have **not yet been verified as present in this repository**. No candidate above is approved or released. Do not infer repository availability from a Library filename or mark a composite board as a production-ready poster.
 
 The public website may link to this Gallery repository but must not embed its image files.
-
 
 ## Shared canon and evidence
 
