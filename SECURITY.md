@@ -4,7 +4,7 @@ Gallery stores creative assets and their provenance records. Security reports ma
 
 ## Reporting
 
-Do not publish credentials, private asset links, participant information or exploitable details in a public issue. Report concerns privately through a verified contact route on the maintainer's GitHub profile. Include the affected path or workflow, impact, safe reproduction steps and any suggested mitigation.
+Do not publish credentials, private asset links, participant information or exploitable details in a public issue. If GitHub private vulnerability reporting is enabled for this repository, use it. If it is unavailable, open a minimal public issue asking the maintainer to establish a private contact route; include no sensitive details until that route is confirmed. Include the affected path or workflow, impact, safe reproduction steps and any suggested mitigation only in the private report.
 
 ## Asset and data safeguards
 
