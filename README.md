@@ -6,6 +6,10 @@ Gallery maintains the provenance, rights, consent, attribution, integrity and ap
 
 **Gallery is a supporting repository, not a fifth practice domain. It is not a public image CDN or automatically published portfolio.** Uploading, generating, committing or merging an asset does not approve it for public use. The public NAKEBUSEN website must not embed Gallery images without separate, explicit asset approval.
 
+## Public platform
+
+[FELOH public website](https://donfelohke.github.io/) is the public presentation surface. Gallery remains the authority for asset rights, consent, provenance and channel-specific publication approval; website publication never follows automatically from asset presence here.
+
 ## Start here
 
 - [Asset manifest](ASSET-MANIFEST.md) — inventory and current disposition.
