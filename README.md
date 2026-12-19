@@ -8,6 +8,8 @@ Gallery maintains the provenance, rights, consent, attribution, integrity and ap
 
 ## Start here
 
+- [Portfolio operating guide](docs/PORTFOLIO-OPERATING-GUIDE.md) — scope, evidence and review boundaries.
+
 - [Asset manifest](ASSET-MANIFEST.md) — inventory and current disposition.
 - [Curation queue](CURATION-QUEUE.md) — assets awaiting review.
 - [Asset approval workflow](ASSET-APPROVAL-WORKFLOW.md) — mandatory human review and publication gate.
