@@ -63,3 +63,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [ASSET-APPROVAL-WORKFLOW.md](ASSET-AP
 ---
 
 **Curate with care. Credit creators. Respect consent. Record provenance.**
+
+
+## Portfolio system
+
+Asset rights, consent, provenance and publication approval. Gallery is governance infrastructure, not a public CDN or a fifth practice domain.
+
+The canonical cross-repository presentation, ownership map, audience journeys, maturity labels and evidence rules are maintained in the [FELOH Portfolio System & Public Presentation](https://github.com/donfelohke/donfelohke/blob/main/docs/PORTFOLIO-SYSTEM-AND-PUBLIC-PRESENTATION-2026-12-21.md). This repository remains authoritative for its specialist subject; the shared guide does not replace its governance or detailed records.
