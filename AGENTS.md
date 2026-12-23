@@ -21,3 +21,11 @@
 - Update the manifest alongside each asset addition or replacement.
 - Record what was checked, what remains unknown, and the intended publication context.
 - Do not merge, publish, or claim rights/consent verification without evidence.
+
+
+## Public copy and editorial standard
+- Apply the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) to public summaries, repository descriptions and project updates.
+- Keep this repository's specialist facts, evidence and maturity authoritative here; link to the shared standard rather than duplicating it.
+- Use the Gallery asset governance register: Use rights-aware, provenance-led language. A file's presence, generation, upload or public availability is not evidence of ownership, licence, consent or approval. State unknowns and scope every approval to its asset, purpose and channel. The public NAKEBUSEN website remains text-first and graphic-free.
+- Do not invent outcomes, metrics, credits, capabilities, permissions, releases or deployment status.
+- Use focused branches and pull requests; preserve provenance and human review boundaries.
