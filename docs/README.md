@@ -52,4 +52,4 @@ The public NAKEBUSEN website remains text-first and does not embed Gallery asset
 
 ## Portfolio research reconciliation · 24 December 2026
 
-- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/pull/216) — shared evidence update, eight-repository authority map, current PR inventory and dependency-ordered integration gates. This register is a navigation and research reference only. It does not grant image, media, performance, dataset or AI-generated asset rights, consent or publication approval. Gallery's asset-specific approval workflow remains authoritative.
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — shared evidence update, eight-repository authority map, current PR inventory and dependency-ordered integration gates. This register is a navigation and research reference only. It does not grant image, media, performance, dataset or AI-generated asset rights, consent or publication approval. Gallery's asset-specific approval workflow remains authoritative.
