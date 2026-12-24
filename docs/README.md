@@ -48,3 +48,8 @@ The public NAKEBUSEN website remains text-first and does not embed Gallery asset
 
 ## Portfolio technology programme · 6 December 2026
 - [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — shared pursuit and technology map; Gallery's asset-rights, consent and human-approval gates remain controlling.
+
+
+## Portfolio research reconciliation · 24 December 2026
+
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/pull/216) — shared evidence update, eight-repository authority map, current PR inventory and dependency-ordered integration gates. This register is a navigation and research reference only. It does not grant image, media, performance, dataset or AI-generated asset rights, consent or publication approval. Gallery's asset-specific approval workflow remains authoritative.
