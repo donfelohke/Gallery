@@ -13,7 +13,8 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 
 ## Curation and approval
-- [FELOH Software Freedom, Free Culture and GNU Standards research](https://github.com/donfelohke/feloh-corpus/blob/main/docs/SOFTWARE-FREEDOM-FSF-GNU-CULTURE-AND-ALGORAVE-2026-12-24.md) — shared rights distinctions across software, documentation, datasets, media, performance and community knowledge; Gallery's asset-specific consent and approval workflow remains authoritative.
+- [Free Culture, LibreSource and Open Creative Practice — Research Map](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FREE-CULTURE-LIBRESOURCE-AND-OPEN-CREATIVE-PRACTICE-RESEARCH-2026-12-24.md) — merged shared map distinguishing software, cultural works, media, datasets and community protocols.
+- [FELOH Free Software, Free Culture and Libre Infrastructure Programme](https://github.com/donfelohke/feloh-corpus/pull/207) — proposed shared research programme under review; no new licence or rights policy adopted. Gallery's asset-specific consent and approval workflow remains authoritative.
 - [Curation policy](CURATION-POLICY.md).
 - [Asset approval workflow](../ASSET-APPROVAL-WORKFLOW.md).
 - [Asset review record template](GALLERY-ASSET-REVIEW-RECORD-TEMPLATE-2026-11-21.md).
