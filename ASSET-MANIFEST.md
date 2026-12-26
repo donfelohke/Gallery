@@ -1,9 +1,10 @@
 # Asset Manifest
 
 **Status:** Intake in progress. No asset is approved for public release by this manifest alone.  
-**Review note:** 2026-12-26 review changed commercial price references only; no candidate asset was added, approved or published.  
-**Last reviewed:** 2026-12-26 · candidate price references reconciled to the NAKEBUSEN controlling service catalogue; asset approval states unchanged  
+**Last reviewed:** 2026-12-06 · canonical service-price references corrected; asset approval states unchanged  
 **Curation queue:** [CURATION-QUEUE.md](CURATION-QUEUE.md)
+
+**State-model migration note · 26 December 2026:** This file currently contains a *candidate intake register*, not a register of admitted assets. Its existing `Status` and `HOLD` labels are legacy candidate dispositions; they are not values in the canonical lifecycle, rights/consent or publication-decision fields. Do not infer ingestion, rights clearance or approval from them. Once an original asset is admitted, create an asset-level record using the [Asset State Model](docs/ASSET-STATE-MODEL.md). Existing candidate facts and unknowns remain unchanged.
 
 ## Admission rules
 
