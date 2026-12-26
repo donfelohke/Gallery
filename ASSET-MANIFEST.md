@@ -1,7 +1,8 @@
 # Asset Manifest
 
 **Status:** Intake in progress. No asset is approved for public release by this manifest alone.  
-**Last reviewed:** 2026-12-06 · canonical service-price references corrected; asset approval states unchanged  
+**Review note:** 2026-12-26 review changed commercial price references only; no candidate asset was added, approved or published.  
+**Last reviewed:** 2026-12-26 · candidate price references reconciled to the NAKEBUSEN controlling service catalogue; asset approval states unchanged  
 **Curation queue:** [CURATION-QUEUE.md](CURATION-QUEUE.md)
 
 ## Admission rules
