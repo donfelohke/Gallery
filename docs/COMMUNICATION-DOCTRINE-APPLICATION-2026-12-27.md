@@ -4,7 +4,7 @@
 **Authority:** FELOH Corpus shared communication doctrine; Gallery remains authoritative for its specialist facts, decisions and operating records.  
 **Status:** Repository-specific application standard; it does not itself assert new policy ratification or publication approval.
 
-Canonical standard: [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md).
+Canonical standard: [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/docs/communication-design-doctrine-2026-12-27/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md).
 
 ## Position and purpose
 
