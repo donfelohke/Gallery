@@ -18,7 +18,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for file in README.md CONTRIBUTING.md ASSET-MANIFEST.md ASSET-APPROVAL-WORKFLOW.md LICENSE AGENTS.md; do
+          for file in README.md CONTRIBUTING.md ASSET-MANIFEST.md ASSET-APPROVAL-WORKFLOW.md LICENSE AGENTS.md docs/ASSET-STATE-MODEL.md docs/CURATION-POLICY.md; do
             test -s "$file" || { echo "Missing or empty required file: $file"; exit 1; }
           done
           for field in "Candidate ID" "Candidate / source reference" "Domain" "Intended use" "Repository path" "Status" "Rights / provenance" "Next action"; do
@@ -28,5 +28,9 @@ jobs:
           grep -Fq "must not embed Gallery images" README.md || { echo "README must preserve the website no-graphics boundary"; exit 1; }
           grep -Fq "not a fifth practice domain" README.md || { echo "README must preserve Gallery as a supporting repository"; exit 1; }
           grep -Fq "INITIALIZED" README.md || { echo "README must retain the current asset-governance maturity label"; exit 1; }
+          grep -Fq "rights_consent" docs/ASSET-STATE-MODEL.md || { echo "State model missing rights/consent field"; exit 1; }
+          grep -Fq "publication_decision" docs/ASSET-STATE-MODEL.md || { echo "State model missing channel-specific publication decision field"; exit 1; }
+          grep -Fq "CLEARED does not mean" docs/ASSET-STATE-MODEL.md || { echo "State model must distinguish rights clearance from publication approval"; exit 1; }
+          grep -Fq "candidate intake register" ASSET-MANIFEST.md || { echo "Manifest must distinguish candidate intake from admitted assets"; exit 1; }
           grep -Fq "not a public image CDN" README.md || { echo "README must preserve the asset-publication boundary"; exit 1; }
           echo "Gallery governance baseline validated; asset rights and approval still require human review."
