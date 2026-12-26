@@ -14,6 +14,7 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 
 ## Curation and approval
+- [Asset State Model](ASSET-STATE-MODEL.md) — independent lifecycle, rights/consent and channel-specific publication states; proposed operational schema.
 - [Free Culture, LibreSource and Open Creative Practice — Research Map](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FREE-CULTURE-LIBRESOURCE-AND-OPEN-CREATIVE-PRACTICE-RESEARCH-2026-12-24.md) — merged shared map distinguishing software, cultural works, media, datasets and community protocols.
 - [FELOH Free Software, Free Culture and Libre Infrastructure Programme](https://github.com/donfelohke/feloh-corpus/pull/207) — proposed shared research programme under review; no new licence or rights policy adopted. Gallery's asset-specific consent and approval workflow remains authoritative.
 - [Curation policy](CURATION-POLICY.md).

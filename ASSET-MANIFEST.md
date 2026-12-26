@@ -4,6 +4,8 @@
 **Last reviewed:** 2026-12-06 · canonical service-price references corrected; asset approval states unchanged  
 **Curation queue:** [CURATION-QUEUE.md](CURATION-QUEUE.md)
 
+**State-model migration note · 26 December 2026:** This file currently contains a *candidate intake register*, not a register of admitted assets. Its existing `Status` and `HOLD` labels are legacy candidate dispositions; they are not values in the canonical lifecycle, rights/consent or publication-decision fields. Do not infer ingestion, rights clearance or approval from them. Once an original asset is admitted, create an asset-level record using the [Asset State Model](docs/ASSET-STATE-MODEL.md). Existing candidate facts and unknowns remain unchanged.
+
 ## Admission rules
 
 One entry per individual asset. A ChatGPT Library source reference is not a repository file and does not establish rights clearance. Keep an item **proposed** until its original bytes are present in this repository and a human review confirms visual quality, provenance, rights, intended use and any required consent.
