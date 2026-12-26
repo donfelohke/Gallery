@@ -35,17 +35,19 @@ Record, as applicable:
 
 Unknown information stays **UNKNOWN** or **PENDING**. Never infer ownership, consent or reuse permission from possession or public availability.
 
-## Release states
+## Asset state model
 
-- **INGESTED** — received; not reviewed.
-- **PENDING** — awaiting evidence or decision.
-- **APPROVED** — approved for the specified purpose and channel only.
-- **RESTRICTED** — limited by rights, consent or context.
-- **REJECTED** — not approved for the proposed use.
-- **SUPERSEDED** — replaced; provenance retained.
-- **WITHDRAWN** — approval withdrawn; future publication stopped and disposition recorded.
+Asset governance uses three independent dimensions. Do not combine them into one overloaded status.
 
-A commit is not a rights clearance. Approval is specific to the asset, purpose and channel. A generated image is not documentary evidence of a real person.
+1. **Lifecycle** — where the asset is in the repository workflow: `INGESTED`, `UNDER_REVIEW`, `DECIDED`, `RETIRED`.
+2. **Rights and consent** — whether the proposed use has a documented legal and ethical basis: `UNKNOWN`, `PENDING`, `CLEARED`, `RESTRICTED`, `DENIED`, `NOT_APPLICABLE`.
+3. **Publication decision** — whether a specific asset may be used for a named purpose and channel: `NOT_REVIEWED`, `PROPOSED`, `APPROVED`, `REJECTED`, `WITHDRAWN`.
+
+Asset class is separate metadata: `MASTER`, `DERIVATIVE`, `REFERENCE`, `DRAFT`, or another explicitly defined class. These labels do not indicate rights clearance or publication approval.
+
+**APPROVED is never a global asset property.** Record the approved purpose, channel, reviewer, decision date, conditions and review/expiry date. A website approval is separate from social, print, portfolio or internal-use approval. Unknown rights or required consent block publication. A commit, merge, generated output or public availability is not approval.
+
+The detailed definitions, transition rules and record schema are in [Asset State Model](docs/ASSET-STATE-MODEL.md).
 
 ## Related practice repositories
 
