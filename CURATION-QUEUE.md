@@ -1,6 +1,6 @@
 # Recommended Poster Curation Queue
 
-**Updated:** 2026-10-31 · portfolio/campaign alignment  
+**Updated:** 2026-12-26 · commercial-fact reconciliation  
 **Repository:** [donfelohke/Gallery](https://github.com/donfelohke/Gallery)  
 **State:** Recommendations only — no asset in this queue is approved or published.
 
@@ -13,7 +13,7 @@ This queue selects the strongest poster concepts from previously generated and d
 | A1 | Arrival | **ELDORET, MEET NAKEBUSEN.** / NOW IN ELDORET TOWN | Local recognition | Strongest launch message; use one authentic loc photograph and a single location signal. |
 | A2 | Craft | **THE CRAFT IS IN THE ROOTS.** / STRUCTURE · TEXTURE · FORM | Demonstrate skill | Lead with visible parting, root work or hands at work; avoid unverified quality claims. |
 | A3 | Identity | **YOUR CROWN. YOUR CRAFT.** | Brand promise | Strong evergreen campaign; prioritise respectful, authentic portrait photography. |
-| A4 | Care and pricing | **MAINTAIN THE ROOT.** | Repeat bookings | Use the approved Eldoret campaign starting prices: Retouch & Styling KES 700+; Sisterlocs Retie KES 1,500+; Artificial Locs Installation KES 3,500+. Confirm scope and final quote before publication. |
+| A4 | Care and pricing | **MAINTAIN THE ROOT.** | Repeat bookings | Use the approved fixed Eldoret prices: Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artificial Locs Installation KES 3,500. These prices are fixed for their listed scopes. Do not add a plus sign or use starting-price language. Work outside a listed scope must be explained and separately agreed before proceeding. |
 | A5 | Process | **BEFORE THE CROWN, THERE IS THE CRAFT.** | Trust and proof | Use genuine process photography; do not imply a concept image is real client work. |
 | A6 | Founder | **I WORK WITH CROWNS. NOT TRENDS.** | Founder story | Use only a genuine, authorised founder portrait and current approved signature. |
 | A7 | Booking banner | **ENQUIRE** / WhatsApp 0719 635 415 · enquiry is not a confirmed booking | Conversion | Keep the contact legible; booking is an enquiry until human confirmation. |
