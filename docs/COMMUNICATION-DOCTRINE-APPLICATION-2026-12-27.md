@@ -21,3 +21,8 @@ Human review, rights/consent evidence and channel-specific approval remain manda
 ## Authority boundary
 
 The shared doctrine governs communication principles; specialist records govern the underlying truth. Update this application when the local source of truth or approved operating boundary changes.
+
+
+## Six-discipline application
+
+This repository applies the six disciplines through rights-aware records: Designcopy makes asset states and approval steps clear; Techcopy records file identity, integrity and transformations; Webcopy describes only assets approved for the named channel; Adcopy cannot turn unapproved assets into campaign material; Brandcopy preserves creator attribution and FELOH identity boundaries; Creative copy contextualises the actual work, creator, source community and permissions. Technical communication supports the asset schema; research communication records provenance and uncertainty. No upload, generation, commit or merge is publication approval.
