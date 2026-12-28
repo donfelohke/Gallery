@@ -81,9 +81,9 @@ The canonical cross-repository ownership map, public presentation, audience jour
 This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). Use rights-aware, provenance-led language. A file's presence, generation, upload or public availability is not evidence of ownership, licence, consent or approval. State unknowns and scope every approval to its asset, purpose and channel. The public NAKEBUSEN website remains text-first and graphic-free. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs audience routing; this repository remains authoritative for its specialist records.
 - [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — functional eyecandy, evidence-led engineering communication, audience routing and campaign standards; owner-approved working standard; see the consolidated system in FELOH Corpus.
 
-## Communication standard
+## Communication and production standard
 
-This repository applies the [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) through its [local communication application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md). Shared principles govern clarity, audience, voice, evidence, maturity and accessibility; this repository remains authoritative for its specialist facts and decisions. See the [documentation index](docs/README.md) for current records.
+This repository applies the current [FELOH SHOW, DON'T TELL production system](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md): DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY. See the [Gallery application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md). Publication remains asset-, purpose- and channel-specific and requires documented human approval.
 
 
 ## SHOW, DON'T TELL — evidence in practice
