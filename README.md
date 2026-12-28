@@ -20,6 +20,7 @@ Gallery maintains the provenance, rights, consent, attribution, integrity and ap
 - [Curation policy](docs/CURATION-POLICY.md) — rights, consent, context and release rules.
 - [Upload archive register](docs/UPLOAD-ARCHIVE-REGISTER-2026-11-24.md) — source and archive history.
 - [Documentation index](docs/README.md).
+- [SHOW, DON'T TELL application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) — owner-approved communication and publication-proof requirements.
 
 ## Asset record requirements
 
