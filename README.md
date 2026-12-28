@@ -78,7 +78,7 @@ The canonical cross-repository ownership map, public presentation, audience jour
 ## Public copy and editorial standard
 
 This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). Use rights-aware, provenance-led language. A file's presence, generation, upload or public availability is not evidence of ownership, licence, consent or approval. State unknowns and scope every approval to its asset, purpose and channel. The public NAKEBUSEN website remains text-first and graphic-free. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs audience routing; this repository remains authoritative for its specialist records.
-- [Proposed FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — functional eyecandy, evidence-led engineering communication, audience routing and campaign standards; proposed; non-binding until separately ratified.
+- [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — functional eyecandy, evidence-led engineering communication, audience routing and campaign standards; owner-approved working standard; see the consolidated system in FELOH Corpus.
 
 ## Communication standard
 
@@ -88,3 +88,8 @@ This repository applies the [FELOH Communication & Design Doctrine](https://gith
 ## SHOW, DON'T TELL — evidence in practice
 
 Show provenance, rights basis, consent scope, integrity checks and channel-specific human approval for every publishable asset. Uploading, generating, committing or merging an asset is not publication approval.
+
+
+## SHOW, DON'T TELL — owner-approved communication system
+
+[FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) governs Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creativecopy and Researchcopy across the portfolio. Apply outcome → mechanism → evidence → boundary → next action. Demonstrate real work, interfaces, service terms, source records and validation; label research and proposals honestly. This repository remains authoritative for its specialist facts, evidence and release status.
