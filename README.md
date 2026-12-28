@@ -51,11 +51,11 @@ The detailed definitions, transition rules and record schema are in [Asset State
 
 ## Related practice repositories
 
-- [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared governance, evidence and provenance.
-- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — GRACE / ROOT and sole transaction interface.
-- [WARENA](https://github.com/donfelohke/WARENA) — GRIT / CAPABILITY engineering.
-- [IKAI](https://github.com/donfelohke/Ikai) — integration and reflective-computing research.
-- [GENJE](https://github.com/donfelohke/Genje) — GLORY / EXPRESSION and creative authorship.
+- [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared governance, evidence and provenance.
+- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — GRACE / ROOT and sole transaction interface.
+- [WARENA](https://github.com/donfelohke/WARENA-Digital) — GRIT / CAPABILITY engineering.
+- [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) — integration and reflective-computing research.
+- [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) — GLORY / EXPRESSION and creative authorship.
 - [Public website](https://donfelohke.github.io/) — text-first public entry; assets are not automatically embedded.
 
 **ONLY NAKEBUSEN TRANSACTS.** Gallery does not create a commercial or checkout destination.
@@ -77,9 +77,14 @@ The canonical cross-repository ownership map, public presentation, audience jour
 
 ## Public copy and editorial standard
 
-This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). Use rights-aware, provenance-led language. A file's presence, generation, upload or public availability is not evidence of ownership, licence, consent or approval. State unknowns and scope every approval to its asset, purpose and channel. The public NAKEBUSEN website remains text-first and graphic-free. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs audience routing; this repository remains authoritative for its specialist records.
-- [Proposed FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — functional eyecandy, evidence-led engineering communication, audience routing and campaign standards; proposed; non-binding until separately ratified.
+This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). Use rights-aware, provenance-led language. A file's presence, generation, upload or public availability is not evidence of ownership, licence, consent or approval. State unknowns and scope every approval to its asset, purpose and channel. The public NAKEBUSEN website remains text-first and graphic-free. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs audience routing; this repository remains authoritative for its specialist records.
+- [Proposed FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — functional eyecandy, evidence-led engineering communication, audience routing and campaign standards; proposed; non-binding until separately ratified.
 
 ## Communication standard
 
-This repository applies the [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) through its [local communication application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md). Shared principles govern clarity, audience, voice, evidence, maturity and accessibility; this repository remains authoritative for its specialist facts and decisions. See the [documentation index](docs/README.md) for current records.
+This repository applies the [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) through its [local communication application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md). Shared principles govern clarity, audience, voice, evidence, maturity and accessibility; this repository remains authoritative for its specialist facts and decisions. See the [documentation index](docs/README.md) for current records.
+
+
+## SHOW, DON'T TELL — evidence in practice
+
+Show provenance, rights basis, consent scope, integrity checks and channel-specific human approval for every publishable asset. Uploading, generating, committing or merging an asset is not publication approval.
