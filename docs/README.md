@@ -4,7 +4,7 @@ Gallery is a supporting asset-governance repository, not a public image CDN or a
 
 ## Communication doctrine and local application · 27 December 2026
 
-- [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — shared framework for Designcopy, Techcopy, technical communication, Adcopy, UX microcopy and research communication; content/audience/voice, outcome → mechanism → evidence, maturity, accessibility and quality gates. Owner-directed working standard; formal Corpus ratification pending.
+- [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — shared framework for Designcopy, Techcopy, Webcopy, Adcopy, Brandcopy and Creative copy; Technical Communication, UX Microcopy and Research Communication remain cross-cutting modes; content/audience/voice, outcome → mechanism → evidence, maturity, accessibility and quality gates. Owner-directed working standard; formal Corpus ratification pending.
 - [Gallery Communication Doctrine Application](COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md) — applies the shared standard to this repository's purpose, audiences, evidence, local constraints and acceptance checks.
 - Existing dated copy, editorial, design and technical-writing records remain available as source history and specialist guidance; consult their stated status and authority. The shared doctrine does not silently ratify a proposal or replace local source-of-truth documents.
 ## Portfolio ownership and authority · 21 December 2026
