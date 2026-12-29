@@ -4,7 +4,7 @@
 
 Canonical standard: [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md).
 
-Gallery applies Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creativecopy and Researchcopy to asset records and publication decisions. Show the actual asset identity, creator, source, rights basis, consent scope, transformations, integrity checks and channel-specific approval. Keep unknowns visible. Do not infer rights or consent from possession, generation, upload, repository presence or public availability.
+Gallery applies the six copy disciplines—Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creativecopy—to asset records and publication decisions. Researchcopy, technical communication and UX microcopy remain cross-cutting modes. Show the actual asset identity, creator, source, rights basis, consent scope, transformations, integrity checks and channel-specific approval. Keep unknowns visible. Do not infer rights or consent from possession, generation, upload, repository presence or public availability.
 
 **APPROVED is scoped, not global.** Record the asset, purpose, channel, reviewer, date, conditions and expiry/review date. Publication approval for a social post does not automatically authorise website, print, campaign or portfolio use. A commit or merge is not publication approval.
 
