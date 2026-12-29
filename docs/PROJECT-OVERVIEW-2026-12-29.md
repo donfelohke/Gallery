@@ -56,3 +56,12 @@ Preserve originals and historical decisions. Maintain attribution and provenance
 **Recommended GitHub topics:** `digital-asset-management` · `asset-provenance` · `copyright` · `consent` · `licensing` · `creative-assets` · `governance`
 
 These values are the repository's discovery metadata baseline. The description and topics must be applied in GitHub repository Settings → General; recording them here does not itself change those settings. Keep this block aligned with the canonical metadata standard in [FELOH Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md). The public website is the shared homepage and discovery front door; this repository remains authoritative for the specialist scope defined above.
+
+## Canonical repository identity and public description
+
+**Repository:** `donfelohke/Gallery`  
+**Public identity:** Gallery — the FELOH asset-governance repository for rights, consent, attribution, provenance, review and publication approval. It does not own the specialist practices’ claims or transact commercially.  
+**Canonical public platform:** https://donfelohke.github.io/  
+**Cross-repository authority:** [FELOH Canonical Dictionary and Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md).
+
+This is the current public-facing repository identity. Older dated planning and audit documents remain historical records and must not be treated as alternate current names, descriptions or repository roles.
