@@ -14,6 +14,27 @@ This dictionary is the shared lexical and metadata contract for the FELOH ecosys
 
 The five connected identity domains are:
 
+## Canonical domain categories & statements · owner-supplied verbatim
+
+These are the canonical domain definitions for the four specialist practice repositories. Preserve category labels and statements exactly wherever those domains are described. They are distinct from GitHub About descriptions.
+
+### 02 · WARENA-Digital
+**Category:** Engineering & Technology  
+**Canonical domain statement:** Reproducible systems, digital infrastructure, software engineering, computing, networking and technological sovereignty.
+
+### 03 · GENJE-Digital-Natives
+**Category:** Creative Expression  
+**Canonical domain statement:** Digital-native creativity, artistic exploration, cultural production, multimedia, performance and new forms of expression.
+
+### 04 · IKAI-Reflective-Computing
+**Category:** Research & Experimentation  
+**Canonical domain statement:** Reflective computing, exploratory research, experimental architectures, interdisciplinary inquiry and emerging computational possibilities.
+
+### 05 · NAKEBUSEN-The-Black-Pearl
+**Category:** Commercial & Cultural Expression  
+**Canonical domain statement:** Productive enterprise, loc culture, considered craft, commercial transactions, cultural identity and independent creative work.
+
+
 - **FELOH** — human authorship, research direction, intellectual synthesis and cross-project governance.
 - **WARENA** — systems engineering, computing, infrastructure, technical research and qualification.
 - **NAKEBUSEN** — beauty and loc-care enterprise, customer relationships and the sole commercial service transaction authority.
