@@ -128,3 +128,12 @@ Apply the [FELOH Ecosystem Copy, Design & Technical Alignment · 29 December 202
 ## Canonical dictionary and metadata vocabulary
 
 Use this repository's [local FELOH Canonical Dictionary & Metadata Vocabulary](docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md) as its maintained reference copy. The canonical master is maintained in [Black-Afrika / FELOH Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md). This README remains authoritative for this repository's specialist facts, evidence, implementation and release status.
+
+## Canonical repository identity and public description
+
+**Repository:** `donfelohke/Gallery`  
+**Public identity:** Gallery — the FELOH asset-governance repository for rights, consent, attribution, provenance, review and publication approval. It does not own the specialist practices’ claims or transact commercially.  
+**Canonical public platform:** https://donfelohke.github.io/  
+**Cross-repository authority:** [FELOH Canonical Dictionary and Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md).
+
+This is the current public-facing repository identity. Older dated planning and audit documents remain historical records and must not be treated as alternate current names, descriptions or repository roles.
