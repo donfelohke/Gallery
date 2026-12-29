@@ -42,6 +42,27 @@ Gallery maintains the provenance, rights, consent, attribution, integrity and ap
 
 **Gallery is a supporting repository, not a fifth practice domain. It is not a public image CDN or automatically published portfolio.** Uploading, generating, committing or merging an asset does not approve it for public use. The public NAKEBUSEN website must not embed Gallery images without separate, explicit asset approval.
 
+
+## Canonical domain categories & statements · owner-supplied verbatim
+
+These are the canonical domain definitions for the four specialist practice repositories. Preserve category labels and statements exactly wherever those domains are described. They are distinct from GitHub About descriptions.
+
+### 02 · WARENA-Digital
+**Category:** Engineering & Technology  
+**Canonical domain statement:** Reproducible systems, digital infrastructure, software engineering, computing, networking and technological sovereignty.
+
+### 03 · GENJE-Digital-Natives
+**Category:** Creative Expression  
+**Canonical domain statement:** Digital-native creativity, artistic exploration, cultural production, multimedia, performance and new forms of expression.
+
+### 04 · IKAI-Reflective-Computing
+**Category:** Research & Experimentation  
+**Canonical domain statement:** Reflective computing, exploratory research, experimental architectures, interdisciplinary inquiry and emerging computational possibilities.
+
+### 05 · NAKEBUSEN-The-Black-Pearl
+**Category:** Commercial & Cultural Expression  
+**Canonical domain statement:** Productive enterprise, loc culture, considered craft, commercial transactions, cultural identity and independent creative work.
+
 ## Public platform
 
 [FELOH public website](https://donfelohke.github.io/) is the public presentation surface. Gallery remains the authority for asset rights, consent, provenance and channel-specific publication approval; website publication never follows automatically from asset presence here.
