@@ -8,6 +8,8 @@
 **Identity boundary:** Gallery is a supporting governance repository, not a fifth practice or public asset CDN.
 <!-- End canonical repository identity -->
 
+Cross-repository naming and link authority: [Canonical Repository Identity & Reference Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md).
+
 **Status:** INITIALIZED — governance records and review workflow. Publication requires explicit human approval.
 
 Gallery maintains the provenance, rights, consent, attribution, integrity and approval records for visual and other creative assets associated with the FELOH practice.
