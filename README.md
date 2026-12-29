@@ -65,10 +65,10 @@ The detailed definitions, transition rules and record schema are in [Asset State
 ## Related practice repositories
 
 - [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared governance, evidence and provenance.
-- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — GRACE / ROOT and sole transaction interface.
-- [WARENA](https://github.com/donfelohke/WARENA-Digital) — GRIT / CAPABILITY engineering.
-- [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) — integration and reflective-computing research.
-- [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) — GLORY / EXPRESSION and creative authorship.
+- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — **GRACE**; loc-care enterprise and sole transaction interface. ROOT is a functional descriptor.
+- [WARENA](https://github.com/donfelohke/WARENA-Digital) — **GRIT**; systems engineering and infrastructure. CAPABILITY is a functional descriptor.
+- [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research, not a fourth practice.
+- [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) — **GLORY**; independent creative authorship. EXPRESSION describes its function.
 - [Public website](https://donfelohke.github.io/) — text-first public entry; assets are not automatically embedded.
 
 **ONLY NAKEBUSEN TRANSACTS.** Gallery does not create a commercial or checkout destination.
