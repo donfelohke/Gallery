@@ -1,0 +1,49 @@
+# Gallery — Creative Asset Governance Overview
+
+**Role:** Rights, consent, attribution, provenance, integrity and publication governance.  
+**Status:** Governance records and review workflow; no automatic public publication.
+
+## Purpose
+Gallery is the asset-governance layer for creative material associated with FELOH projects. It records where an asset came from, who created it, what rights apply, whose consent is required, how it has been transformed and whether a specific use is approved.
+
+Gallery is not a fifth practice domain, a public image CDN or an automatic portfolio publishing pipeline.
+
+## Scope
+Assets may include photographs, illustrations, graphics, audio, video, performances, voice recordings, movement data, datasets, generated media and derivatives. Each class may require different legal, ethical, cultural and technical checks.
+
+## Required asset record
+1. Stable asset ID, filename, format, dimensions / duration and checksum.
+2. Creator, source, capture or creation date and acquisition method.
+3. Licence, ownership basis, permissions, attribution and restrictions.
+4. Consent scope for identifiable people, voices, performances and personal information.
+5. Cultural, editorial and project context.
+6. Original-to-derivative relationships and transformation history.
+7. Reviewer, decision date, approved purpose / channel and review or expiry conditions.
+
+Unknowns remain UNKNOWN or PENDING. Possession, public availability, generation or a Git commit does not establish ownership, consent or permission.
+
+## Three independent state dimensions
+- **Lifecycle:** INGESTED, UNDER_REVIEW, DECIDED, RETIRED.
+- **Rights and consent:** UNKNOWN, PENDING, CLEARED, RESTRICTED, DENIED, NOT_APPLICABLE.
+- **Publication decision:** NOT_REVIEWED, PROPOSED, APPROVED, REJECTED, WITHDRAWN.
+
+Asset class is separate metadata. **APPROVED is never a global asset property.** Approval names the specific asset, purpose, channel, reviewer, date and conditions. Website approval does not imply social, print, portfolio or commercial approval.
+
+## Publication gate
+Verify source and creator; establish rights; confirm consent; review cultural and editorial context; verify integrity and derivative relationships; record human approval for the exact channel and purpose; recheck restrictions, expiry and withdrawal status. If a required element is unresolved, publication is blocked pending review.
+
+## Ecosystem interfaces
+GENJE owns creative authorship; Gallery governs publication permissions. FELOH Corpus provides shared governance and evidence methods. NAKEBUSEN owns customer operations; customer images or testimonials need separate permission. WARENA may provide tooling but cannot grant rights. IKAI research involving people or sensor data requires participant safeguards. The public website is text-first and image-free; Gallery assets are not automatically embedded.
+
+**ONLY NAKEBUSEN TRANSACTS commercially.** Gallery is not a checkout, booking or payment destination.
+
+## Start here
+- [Asset manifest](../ASSET-MANIFEST.md)
+- [Curation queue](../CURATION-QUEUE.md)
+- [Asset approval workflow](../ASSET-APPROVAL-WORKFLOW.md)
+- [Curation policy](CURATION-POLICY.md)
+- [Asset state model](ASSET-STATE-MODEL.md)
+- [Documentation index](README.md)
+
+## Stewardship
+Preserve originals and historical decisions. Maintain attribution and provenance. Escalate uncertain rights, culturally restricted material, disputed ownership and withdrawal requests for human review. Do not silently replace an earlier decision; record the new decision and its relationship to the prior record.
