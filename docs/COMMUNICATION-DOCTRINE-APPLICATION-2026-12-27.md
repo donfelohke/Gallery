@@ -1,10 +1,10 @@
 # Gallery — Communication Doctrine Application
 
-**Date:** 27 December 2026  
+**Date:** 29 December 2026  
 **Authority:** FELOH Corpus shared communication doctrine; Gallery remains authoritative for its specialist facts, decisions and operating records.  
-**Status:** Repository-specific application standard; it does not itself assert new policy ratification or publication approval.
+**Status:** Owner-approved repository-specific working application of the 29 December 2026 system; it does not itself assert formal institutional ratification or publication approval.
 
-Canonical standard: [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md).
+Canonical standard: [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md).
 
 ## Position and purpose
 
@@ -20,7 +20,7 @@ Human review, rights/consent evidence and channel-specific approval remain manda
 
 ## Authority boundary
 
-The shared doctrine governs communication principles; specialist records govern the underlying truth. Update this application when the local source of truth or approved operating boundary changes.
+This is an owner-approved working application of the 29 December 2026 SHOW, DON'T TELL system. It does not change specialist authority, asset rights, release maturity, legal status, institutional ratification or publication permissions. The shared doctrine governs communication principles; Gallery's asset records and human decisions govern the underlying truth. Update this application when the local source of truth or approved operating boundary changes.
 
 
 ## Six-discipline application
