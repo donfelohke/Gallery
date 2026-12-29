@@ -27,6 +27,27 @@ FELOH is an independently authored, African-centred body of work, intellectual i
 **Role:** Rights, consent, attribution, provenance, integrity and publication governance.  
 **Status:** Governance records and review workflow; no automatic public publication.
 
+
+## Canonical domain categories & statements · owner-supplied verbatim
+
+These are the canonical domain definitions for the four specialist practice repositories. Preserve category labels and statements exactly wherever those domains are described. They are distinct from GitHub About descriptions.
+
+### 02 · WARENA-Digital
+**Category:** Engineering & Technology  
+**Canonical domain statement:** Reproducible systems, digital infrastructure, software engineering, computing, networking and technological sovereignty.
+
+### 03 · GENJE-Digital-Natives
+**Category:** Creative Expression  
+**Canonical domain statement:** Digital-native creativity, artistic exploration, cultural production, multimedia, performance and new forms of expression.
+
+### 04 · IKAI-Reflective-Computing
+**Category:** Research & Experimentation  
+**Canonical domain statement:** Reflective computing, exploratory research, experimental architectures, interdisciplinary inquiry and emerging computational possibilities.
+
+### 05 · NAKEBUSEN-The-Black-Pearl
+**Category:** Commercial & Cultural Expression  
+**Canonical domain statement:** Productive enterprise, loc culture, considered craft, commercial transactions, cultural identity and independent creative work.
+
 ## Purpose
 Gallery is the asset-governance layer for creative material associated with FELOH projects. It records where an asset came from, who created it, what rights apply, whose consent is required, how it has been transformed and whether a specific use is approved.
 
