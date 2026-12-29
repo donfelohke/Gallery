@@ -94,3 +94,7 @@ Show provenance, rights basis, consent scope, integrity checks and channel-speci
 ## SHOW, DON'T TELL — owner-approved communication system
 
 [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) governs Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creativecopy and Researchcopy across the portfolio. Apply outcome → mechanism → evidence → boundary → next action. Demonstrate real work, interfaces, service terms, source records and validation; label research and proposals honestly. This repository remains authoritative for its specialist facts, evidence and release status.
+
+## Shared communication and copy research
+
+The cross-project source library and method are maintained in the [FELOH Copy Research Master Bibliography](https://github.com/donfelohke/Black-Afrika/blob/bdb3733b89913c8fb9f58450b68cad9caca46f10/research/FELOH-COPY-RESEARCH-MASTER-BIBLIOGRAPHY-2026-12-29.md). **Research focus for this repository:** Creative asset copy research: attribution, rights, consent, provenance, cultural context, metadata and channel-specific publication decisions. Copy research informs BRANDCOPY, DESIGNCOPY, TECHCOPY, WEBCOPY, ADCOPY and CREATIVE COPY; Researchcopy is the cross-cutting evidence discipline. This repository remains authoritative for its own project facts, source evidence, operations and release status.
