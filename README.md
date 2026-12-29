@@ -1,5 +1,13 @@
 # Gallery — Creative Asset Governance
 
+
+<!-- Canonical repository identity -->
+**Canonical repository:** `donfelohke/Gallery`  
+**Project identity:** Gallery  
+**Repository function:** Creative-asset rights, consent, attribution, provenance and publication governance  
+**Identity boundary:** Gallery is a supporting governance repository, not a fifth practice or public asset CDN.
+<!-- End canonical repository identity -->
+
 **Status:** INITIALIZED — governance records and review workflow. Publication requires explicit human approval.
 
 Gallery maintains the provenance, rights, consent, attribution, integrity and approval records for visual and other creative assets associated with the FELOH practice.
