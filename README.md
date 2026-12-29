@@ -182,3 +182,7 @@ Use this repository's [local FELOH Canonical Dictionary & Metadata Vocabulary](d
 **Cross-repository authority:** [FELOH Canonical Dictionary and Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md).
 
 This is the current public-facing repository identity. Older dated planning and audit documents remain historical records and must not be treated as alternate current names, descriptions or repository roles.
+
+## Founder identity
+
+The single public founder identity is **F3L0H** · [@donfelohke](https://github.com/donfelohke) · **#HisGenjeness**. Retired aliases are not current brands or project identities. Follow the [FELOH Identity Consolidation standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md); preserve dated historical records and legal/payment names only where required.
