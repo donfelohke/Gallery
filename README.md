@@ -1,5 +1,15 @@
 # Gallery — Creative Asset Governance
 
+
+<!-- Canonical repository identity -->
+**Canonical repository:** `donfelohke/Gallery`  
+**Project identity:** Gallery  
+**Repository function:** Creative-asset rights, consent, attribution, provenance and publication governance  
+**Identity boundary:** Gallery is a supporting governance repository, not a fifth practice or public asset CDN.
+<!-- End canonical repository identity -->
+
+Cross-repository naming and link authority: [Canonical Repository Identity & Reference Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md).
+
 **Status:** INITIALIZED — governance records and review workflow. Publication requires explicit human approval.
 
 Gallery maintains the provenance, rights, consent, attribution, integrity and approval records for visual and other creative assets associated with the FELOH practice.
@@ -102,3 +112,8 @@ The cross-project source library and method are maintained in the [FELOH Copy Re
 ## Portfolio documentation reconciliation
 
 The shared eight-repository documentation audit, canonical ownership boundaries, open verification work and completion criteria are tracked in the [FELOH Portfolio Documentation Reconciliation · 29 December 2026](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-DOCUMENTATION-RECONCILIATION-2026-12-29.md). This is a coordination record, not a replacement for this repository's specialist documentation or a claim that all audit work is complete.
+
+
+## Live portfolio reconciliation · 29 December 2026
+
+The current eight-repository inventory, source-level website inspection, confirmed release gaps and remaining cross-project acceptance work are recorded in the [FELOH Portfolio Reconciliation — Live Checkpoint](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-RECONCILIATION-LIVE-CHECKPOINT-2026-12-29.md). This is a partially verified checkpoint, not a completion certificate. Specialist repositories remain authoritative for their own facts and evidence. **ONLY NAKEBUSEN TRANSACTS COMMERCIALLY.**
