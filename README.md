@@ -7,6 +7,11 @@
 **Repository function:** Creative-asset rights, consent, attribution, provenance and publication governance  
 **Identity boundary:** Gallery is a supporting governance repository, not a fifth practice or public asset CDN.
 <!-- End canonical repository identity -->
+
+## Programme connection · cultural knowledge and asset stewardship
+
+The [African Spiritual & Intellectual Inheritance Programme](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-spiritual-intellectual-inheritance/README.md) may produce manuscripts, oral-history recordings, educational media, translations, maps and creative interpretations. Gallery governs asset-level provenance, rights, consent, attribution and publication decisions for any media proposed for curation or release. Community authority and sacred/restricted-knowledge limits apply in addition to copyright and individual consent. No programme material is automatically cleared for publication by being documented, digitised, publicly accessible or linked from the Corpus.
+
  
 **Current shared authority:** [FELOH Canonical Authority & Supersession Register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-AUTHORITY-REGISTER-2026-12-30.md) · [Licensing & Rights Matrix](https://github.com/donfelohke/Black-Afrika/blob/main/docs/LICENSING-AND-RIGHTS-MATRIX.md). This specialist repository remains authoritative for its own domain facts and implementation records.
 
