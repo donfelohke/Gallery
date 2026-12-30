@@ -1,6 +1,7 @@
 # Recommended Poster Curation Queue
 
-**Updated:** 2026-10-31 · portfolio/campaign alignment  
+**Original curation:** 2026-10-31 · portfolio/campaign alignment  
+**Last reviewed:** 2026-12-30 · source binaries remain outside the repository; no assets are approved or published.  
 **Repository:** [donfelohke/Gallery](https://github.com/donfelohke/Gallery)  
 **State:** Recommendations only — no asset in this queue is approved or published.
 
@@ -26,7 +27,7 @@ This queue selects the strongest poster concepts from previously generated and d
 **Parent context:** NAKEBUSEN — Beautiful Roots. Sovereign Systems.  
 **Creative principle:** Penye NIA, Pana Njia.
 
-The launch brief sets the authentic founder portrait (yellow cap, blue shirt) as the dominant human anchor, six other supplied images as supporting visual references, and the website as the governing reference for current messaging and destination. This is a design brief, not evidence that the source files are present, rights-cleared or approved. See [GENJE launch brief](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-ZA-WARENA-LAUNCH-BRIEF-2026-10-31.md).
+The launch brief sets the authentic founder portrait (yellow cap, blue shirt) as the dominant human anchor, six other supplied images as supporting visual references, and the website as the governing reference for current messaging and destination. This is a design brief, not evidence that the source files are present, rights-cleared or approved. See [GENJE launch brief](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/docs/GENJE-ZA-WARENA-LAUNCH-BRIEF-2026-10-31.md).
 
 ## Priority B — Brand / technical posters
 

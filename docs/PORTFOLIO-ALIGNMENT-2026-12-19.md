@@ -10,4 +10,4 @@ Link each proposed publication to its asset record, rights basis, consent scope 
 - Resolve contradictions with a linked decision and evidence; do not silently overwrite history.
 - Record checks actually run, their results, and remaining human gates.
 - Preserve licences, provenance and repository boundaries.
-- Link the cross-repository execution register in feloh-corpus.
+- Link the cross-repository execution register in [Black-Afrika / FELOH Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/governance/FELOH-MASTER-EXECUTION-AND-REMEDIATION-REGISTER.md); its status is proposed and it does not itself authorise merges or releases.
