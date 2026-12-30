@@ -60,3 +60,17 @@ The public website policy prohibits embedding graphics. Do not add inline images
 - [ ] Manifest updated without erasing prior decisions.
 
 **A generated reference is not the canonical original. A merged pull request is not publication approval.**
+
+## 8. Indigenous, sacred and community-held knowledge
+
+For assets connected to the [African Spiritual & Intellectual Inheritance Programme](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-spiritual-intellectual-inheritance/README.md), apply additional cultural and community review alongside the normal rights and consent checks.
+
+- Identify whether the material is public, community-held, sacred, ceremonial, initiatory, restricted or location-sensitive; do not guess where the status is unknown.
+- Establish who has authority to permit access, recording, translation, adaptation and publication. One participant's consent does not automatically authorise disclosure on behalf of a whole community.
+- Record community-defined conditions, attribution preferences, embargoes, permitted audiences, derivative restrictions and review dates.
+- Treat oral-history consent, copyright/licence, privacy consent and community permission as distinct checks. One does not substitute for another.
+- Do not publish restricted knowledge, sacred imagery, ritual recordings, burial information or vulnerable-site locations without explicit and appropriate authority.
+- If permission is unresolved, set rights/consent to `PENDING` or `RESTRICTED` and publication to `NOT_REVIEWED` or `WITHDRAWN`; withhold the asset or publish only a non-revealing metadata record if that itself is permitted.
+- Do not commercialise or adapt traditional knowledge without appropriate consent, benefit-sharing and legal review.
+
+This section does not grant Gallery authority to determine the meaning of a tradition. It establishes publication safeguards; the programme's research protocol and relevant community custodians govern subject interpretation and access conditions.
