@@ -7,6 +7,9 @@
 **Repository function:** Creative-asset rights, consent, attribution, provenance and publication governance  
 **Identity boundary:** Gallery is a supporting governance repository, not a fifth practice or public asset CDN.
 <!-- End canonical repository identity -->
+
+**Shared subject-design standard:** [FELOH Subject Design & Knowledge Progression Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) · [Portfolio application audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-PORTFOLIO-APPLICATION-AND-COMPLETENESS-AUDIT-2026-12-30.md). Specialist authority and applicability boundaries remain local.
+
  
 **Current shared authority:** [FELOH Canonical Authority & Supersession Register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-AUTHORITY-REGISTER-2026-12-30.md) · [Licensing & Rights Matrix](https://github.com/donfelohke/Black-Afrika/blob/main/docs/LICENSING-AND-RIGHTS-MATRIX.md). This specialist repository remains authoritative for its own domain facts and implementation records.
 
