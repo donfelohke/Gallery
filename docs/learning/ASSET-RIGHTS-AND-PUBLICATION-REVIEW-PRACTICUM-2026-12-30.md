@@ -67,7 +67,7 @@ Describe a hypothetical crop, edit, remix, transcription or format conversion. L
 
 ### Exercise 4 — Channel-specific decision
 
-Recommend APPROVE, RESTRICT, HOLD or REJECT for one defined channel only, with evidence, rationale, expiry/review condition and escalation. A permission for one channel must not be generalised to every channel.
+Record the canonical `publication_decision` value: `NOT_REVIEWED`, `PROPOSED`, `APPROVED`, `REJECTED` or `WITHDRAWN`. Record the separate `rights_consent` state: `UNKNOWN`, `PENDING`, `CLEARED`, `RESTRICTED`, `DENIED` or `NOT_APPLICABLE`. Keep an unresolved case in review with publication not approved; include evidence, rationale, expiry/review condition and escalation. A permission for one channel must not be generalised to every channel.
 
 **Output:** completed review decision with conditions.
 
@@ -85,7 +85,7 @@ A reviewer checks:
 - evidence supports the intended channel and scope;
 - original and derivative relationships are traceable;
 - cultural context and restrictions are considered;
-- decision status and reviewer are recorded;
+- canonical lifecycle, rights/consent and publication states are recorded independently, with reviewer and decision date;
 - unresolved issues are held or escalated;
 - publication approval is explicit, human and channel-specific.
 
