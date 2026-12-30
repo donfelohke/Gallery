@@ -1,7 +1,7 @@
 # Asset Manifest
 
 **Status:** Intake in progress. No asset is approved for public release by this manifest alone.  
-**Last reviewed:** 2026-12-06 · canonical service-price references corrected; asset approval states unchanged  
+**Last reviewed:** 2026-12-30 · repository tree checked; no asset binaries admitted; candidate and approval states unchanged  
 **Curation queue:** [CURATION-QUEUE.md](CURATION-QUEUE.md)
 
 **State-model migration note · 26 December 2026:** This file currently contains a *candidate intake register*, not a register of admitted assets. Its existing `Status` and `HOLD` labels are legacy candidate dispositions; they are not values in the canonical lifecycle, rights/consent or publication-decision fields. Do not infer ingestion, rights clearance or approval from them. Once an original asset is admitted, create an asset-level record using the [Asset State Model](docs/ASSET-STATE-MODEL.md). Existing candidate facts and unknowns remain unchanged.
@@ -27,7 +27,7 @@ One entry per individual asset. A ChatGPT Library source reference is not a repo
 
 ## Current campaign reference
 
-**GENJE ZA WARENA — THE FIRE OF THE FORMIDABLE.** The founder portrait is the intended dominant image; six additional supplied images are supporting references; the website governs current public messaging and destination. See the [GENJE launch brief](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-ZA-WARENA-LAUNCH-BRIEF-2026-10-31.md). This reference does not establish that source files have been committed, rights-cleared or approved.
+**GENJE ZA WARENA — THE FIRE OF THE FORMIDABLE.** The founder portrait is the intended dominant image; six additional supplied images are supporting references; the website governs current public messaging and destination. See the [GENJE launch brief](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/docs/GENJE-ZA-WARENA-LAUNCH-BRIEF-2026-10-31.md). This reference does not establish that source files have been committed, rights-cleared or approved.
 
 ## Release checklist
 
@@ -61,6 +61,6 @@ The public website may link to this Gallery repository but must not embed its im
 
 ## Shared canon and evidence
 
-The [F3L0H Sovereign Master Corpus](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-SOVEREIGN-MASTER-CORPUS-2026-11-20.md) defines current cross-domain ownership and commercial boundaries. Gallery's [ASSET-APPROVAL-WORKFLOW.md](ASSET-APPROVAL-WORKFLOW.md) defines asset-level review; this manifest records per-asset provenance, rights, consent, intended use and approval evidence.
+The [FELOH Canonical Authority & Supersession Register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-AUTHORITY-REGISTER-2026-12-30.md) defines current cross-domain ownership and commercial boundaries. Gallery's [ASSET-APPROVAL-WORKFLOW.md](ASSET-APPROVAL-WORKFLOW.md) defines asset-level review; this manifest records per-asset provenance, rights, consent, intended use and approval evidence.
 
 | NAK-BLACK-PEARL-001 | NAKEBUSEN / BLACK PEARL historical poster; three user-supplied photographs of one physical poster | NAKEBUSEN · historical beauty advertising | Internal historical record and brand-evolution reference | Not yet deposited | HOLD — documentation record only | Original designer, photographer, embedded-image rights, date and depicted-person consent UNKNOWN | Preserve transcription and provenance limits; deposit binaries only after archive intake review |
