@@ -211,3 +211,6 @@ Creative and educational work associated with the FELOH [Beauty · Technology ·
 
 This programme link does not authorise publication or create an image library for the public NAKEBUSEN website. Asset presence, generation, commit or merge is not approval. **ONLY NAKEBUSEN TRANSACTS commercially.**
 
+## Subject design and knowledge progression
+
+The shared FELOH subject-design standard applies to Gallery training, curator onboarding and review procedures where knowledge or capability is taught. See [local applicability pointer](docs/SUBJECT-DESIGN-POINTER-2026-12-30.md) and [canonical standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md). Gallery remains authoritative for provenance, rights, consent, attribution, curation and publication decisions.

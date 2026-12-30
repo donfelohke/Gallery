@@ -55,3 +55,9 @@ Preserve original masters unchanged. Link derivatives to their source. On withdr
 - [Curation Queue](../CURATION-QUEUE.md) records proposals, not approvals.
 
 This is proposed operational guidance. It does not grant rights, create consent or approve an asset.
+
+## Subject design for curator training · 30 December 2026
+
+The [FELOH Subject Design & Knowledge Progression Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) applies to Gallery training materials, reviewer onboarding and curatorial procedures where knowledge or capability is being taught. Such a subject should connect concepts, source materials, review tools, supervised practice, reviewer assessment/calibration, real-world publication decisions and further references.
+
+Do not force every asset record into a curriculum. Keep lifecycle, rights/consent and publication decision separate. A worked training example must demonstrate that ingestion does not imply clearance, that unknown/pending rights are not cleared, and that approval is specific to a proposed use and channel. Final decisions remain human, recorded and asset-specific. See the [portfolio application audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-PORTFOLIO-APPLICATION-AND-COMPLETENESS-AUDIT-2026-12-30.md) for sampled gaps.
