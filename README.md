@@ -8,6 +8,15 @@
 **Identity boundary:** Gallery is a supporting governance repository, not a fifth practice or public asset CDN.
 <!-- End canonical repository identity -->
 
+## Programme connection · African Civilisational Knowledge
+
+Gallery governs provenance, rights, consent, attribution, restrictions and publication approval for programme recordings, images, maps, manuscripts, sound, performance documentation and language assets. Documentation does not automatically authorise publication.
+
+- [Asset governance requirements](docs/AFRICAN-CIVILISATIONAL-KNOWLEDGE-ASSET-GOVERNANCE-2026-12-30.md)
+- [Canonical programme](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/african-civilisational-knowledge)
+
+
+
 ## Programme connection · cultural knowledge and asset stewardship
 
 The [African Spiritual & Intellectual Inheritance Programme](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-spiritual-intellectual-inheritance/README.md) may produce manuscripts, oral-history recordings, educational media, translations, maps and creative interpretations. Gallery governs asset-level provenance, rights, consent, attribution and publication decisions for any media proposed for curation or release. Community authority and sacred/restricted-knowledge limits apply in addition to copyright and individual consent. No programme material is automatically cleared for publication by being documented, digitised, publicly accessible or linked from the Corpus.
