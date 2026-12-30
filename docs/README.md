@@ -1,5 +1,9 @@
 # Gallery Documentation Index
 
+## Asset stewardship learning pathway · 30 December 2026
+
+[Asset Rights and Publication Review Practicum](learning/ASSET-RIGHTS-AND-PUBLICATION-REVIEW-PRACTICUM-2026-12-30.md) — synthetic-case training in provenance, rights, consent, derivative lineage, channel-specific approval and reviewer calibration. It does not grant delegated approval authority; real assets remain subject to the existing human approval workflow.
+
 ## Q347 canonical identity baseline · 26 December 2026
 
 FELOH is an independently authored, African-centred body of work, intellectual identity and evolving framework connecting disciplines, people, knowledge, technologies, institutions and productive capabilities. It is not reducible to a software portfolio, startup, commercial company, research institute or collection of unrelated repositories.
