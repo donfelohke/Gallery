@@ -204,3 +204,10 @@ This is the current public-facing repository identity. Older dated planning and 
 ## Founder identity
 
 The single public founder identity is **F3L0H** · [@donfelohke](https://github.com/donfelohke) · **#HisGenjeness**. Retired aliases are not current brands or project identities. Follow the [FELOH Identity Consolidation standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md); preserve dated historical records and legal/payment names only where required.
+
+## Beauty · Technology · Expression asset governance
+
+Creative and educational work associated with the FELOH [Beauty · Technology · Expression integration architecture](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-BEAUTY-TECHNOLOGY-EXPRESSION-INTEGRATION-2026-12-30.md) must follow this repository's asset records, rights and consent review, attribution, integrity checks and channel-specific publication approval. Client photographs, demonstrations, cultural materials and learner portfolios require explicit, appropriately scoped permission; possession or public availability is not permission to reuse.
+
+This programme link does not authorise publication or create an image library for the public NAKEBUSEN website. Asset presence, generation, commit or merge is not approval. **ONLY NAKEBUSEN TRANSACTS commercially.**
+
