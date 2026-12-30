@@ -133,3 +133,7 @@ The public NAKEBUSEN website remains text-first and does not embed Gallery asset
 **Cross-repository authority:** [FELOH Canonical Dictionary and Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md).
 
 This is the current public-facing repository identity. Older dated planning and audit documents remain historical records and must not be treated as alternate current names, descriptions or repository roles.
+
+## Subject design and knowledge progression
+
+[Local applicability pointer](SUBJECT-DESIGN-POINTER-2026-12-30.md) · [Canonical FELOH standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md). The standard applies to Gallery training and curatorial learning; it does not convert every asset record into a curriculum or grant publication rights.
