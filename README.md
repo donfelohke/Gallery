@@ -1,6 +1,7 @@
 # Gallery · Creative Asset Governance
 
 **Canonical repository:** `donfelohke/Gallery`  
+**Repository function:** Creative-asset stewardship for provenance, rights, consent, attribution, integrity and channel-specific publication approval  
 **Function:** Asset provenance, rights, consent, attribution, integrity and publication approval  
 **Boundary:** Supporting governance repository—not a fifth practice domain, not a public image CDN and not an automatic portfolio.
 
