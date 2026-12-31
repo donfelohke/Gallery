@@ -2,7 +2,7 @@
 
 **Canonical repository:** `donfelohke/Gallery`  
 **Function:** Asset provenance, rights, consent, attribution, integrity and publication approval  
-**Boundary:** Supporting governance repository—not a fifth practice, public asset CDN or automatic portfolio.
+**Boundary:** Supporting governance repository—not a fifth practice domain, public asset CDN or automatic portfolio.
 
 Gallery records the conditions under which creative assets may be retained, transformed, credited and published. An asset being uploaded, generated, committed, merged or publicly accessible does not mean it is cleared for use.
 
@@ -38,9 +38,13 @@ Unknown information stays **UNKNOWN** or **PENDING**. Never infer ownership, con
 
 Asset class is separate metadata. **APPROVED is never a global asset property.** Approval must name the purpose, channel, reviewer, date and conditions. Website approval is separate from social, print, portfolio or internal-use approval. Unknown rights or required consent block publication.
 
+## Repository maturity
+
+**Status: INITIALIZED.** This describes the current asset-governance repository state; it does not mean that any asset has rights clearance or publication approval.
+
 ## Publication boundaries
 
-The public NAKEBUSEN website remains image-free under its current approved constraint. No Gallery asset should be embedded there without a separate, explicit asset approval and a changed website decision.
+The public NAKEBUSEN website remains image-free under its current approved constraint. The public website must not embed Gallery images without a separate, explicit asset approval and a changed website decision. No Gallery asset should be embedded there under the current constraint.
 
 Gallery supports every practice but does not create a commercial or checkout destination. **ONLY NAKEBUSEN TRANSACTS.**
 
