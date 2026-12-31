@@ -2,7 +2,7 @@
 
 **Canonical repository:** `donfelohke/Gallery`  
 **Function:** Asset provenance, rights, consent, attribution, integrity and publication approval  
-**Boundary:** Supporting governance repository—not a fifth practice domain, public asset CDN or automatic portfolio.
+**Boundary:** Supporting governance repository—not a fifth practice domain, not a public image CDN and not an automatic portfolio.
 
 Gallery records the conditions under which creative assets may be retained, transformed, credited and published. An asset being uploaded, generated, committed, merged or publicly accessible does not mean it is cleared for use.
 
